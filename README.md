@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎬 VideoMind — YouTube RAG Chatbot
 
 Paste any YouTube link, and chat with it. VideoMind pulls the video's transcript,
@@ -106,3 +107,6 @@ youtube-rag-chatbot/
 > Gemini-based embeddings, a custom vector similarity search, and grounded answer generation with
 > Gemini 2.5 Flash-Lite, returning cited, clickable timestamps back to the source video. Built with
 > Python and Streamlit.
+=======
+# Youtube-RAG
+>>>>>>> 6a3a139eeaf8753706a143e1679c7f18a200c4a9
